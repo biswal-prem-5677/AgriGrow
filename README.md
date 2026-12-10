@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/AgriGrow/main/assets/banner.svg" alt="AgriGrow" width="100%"/></p>
+
 # AgriGrow — Master Overview
 
 > **Read this document first. It is the navigation hub for the entire project.**
